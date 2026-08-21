@@ -1,7 +1,7 @@
 # Home Lab-Home-Server-Administration
 
 ## Overview
-Personal project undertaken to expand knowledge over Summer break. Runs of a Proxmox Hypervisor running dedicated Ubuntu servers which each operate a myriad of Minecraft servers. Contains scripts for core server functionality alongside a Python bot integrated with Discord's API for remote orchestration. Ports were configured o home network so people in outside networks can join running worlds, furthermore multiple worlds can be operated at once through the smart divisions of communications across port interactions
+Personal project undertaken to expand knowledge over Summer break. Runs of a Proxmox Hypervisor running dedicated Ubuntu servers which each operate a myriad of Minecraft servers. Contains scripts for core server functionality alongside a Python bot integrated with Discord's API for remote orchestration. Ports were configured to home network so people in outside networks can join running worlds, furthermore multiple worlds can be operated at once through the smart divisions of communications across port interactions
 
 ## Features
 - Scripts for Stopping or Starting Servers
@@ -25,6 +25,7 @@ Personal project undertaken to expand knowledge over Summer break. Runs of a Pro
 
 - Helped reinforce my understanding of Systems architecture
 - Introduced myself to Linux systems and familiarised myself further with the command line
+- Helped develop what I had learnt in lessons about the fundamentals of networking through the editing of my home router
 - Reinforced the importance of good programming practice and the importance of planning code flow before starting its development
 - Taught me Bash and Scripting
 - Introduced myself to Cron
